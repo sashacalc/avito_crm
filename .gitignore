@@ -1,0 +1,17 @@
+## ignore files
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+data/*.db
+data/*.db-wal
+data/*.db-shm
+backups/*.db
+migrations/*
+.db
+*migrations/*.db*
+*.db
+*.db-wal
+*.db-shm
+.DS_Store
